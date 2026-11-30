@@ -2,6 +2,8 @@
 
 Play **Adastra** on anything with an internet connection. With this adaptation, there are no compatibility issues at all—whether on Android, iOS, Windows, or Linux.
 
+Note: The original novel Adastra by Echo Project is tagged as 18+ on https://echoproject.itch.io/adastra
+
 ## How to Play
 * **Launch the game:** [Click here to play in your browser](https://leonthefvn.github.io/Web-Adastra/)
 * **Black screen after loading?** Click or tap anywhere on the black screen and the main menu will load (browsers require a tap to unlock audio).
